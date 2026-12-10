@@ -1,7 +1,7 @@
 # Freemake Video Converter Gold
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Freemake-Video-Converter-Gold)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Freemake-Video-Converter-Gold)
+> #### Archive Раsswоrd: `2026`
 
 
 Freemake Video Converter Gold is a comprehensive media processing utility that rips, converts, and transcodes video content across major high-definition formats.
